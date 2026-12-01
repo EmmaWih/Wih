@@ -1,6 +1,6 @@
 # Hi my name is Emmanuel Wih
 
-## Data Analyst | Graphics/UX Designer
+## Data Analyst 
 
 Hello there! I'm Emmanuel Wih, a passionate Data Analyst and Graphics/UX Designer. With a strong background in both data analysis and design, I combine the power of data-driven insights with compelling visual experiences.
 
