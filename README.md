@@ -2,7 +2,7 @@
 
 ## Data Analyst 
 
-Hello there! I'm Emmanuel Wih, a passionate Data Analyst and Graphics/UX Designer. With a strong background in both data analysis and design, I combine the power of data-driven insights with compelling visual experiences.
+Hello there! I'm Emmanuel Wih, a passionate Data Analyst. With a strong background in both data analysis and design, I combine the power of data-driven insights with compelling visual experiences.
 
 ### About Me
 I thrive on transforming raw data into meaningful insights that drive informed decisions. I have a keen eye for detail and a knack for uncovering hidden patterns in complex datasets. My analytical mindset allows me to approach problems systematically, ensuring accurate and valuable results.
